@@ -325,6 +325,8 @@ public class TopToolbar extends Composite {
     // menus as expected. It should be refactored.
     int projectCount = ProjectListBox.getProjectListBox().getProjectList().getMyProjectsCount();
     if (view == Ode.PROJECTS) {  // We are in the Projects view
+      connectDropDown.setVisible(false);
+      buildDropDown.setVisible(false);
       if ("ProjectDesignOnly".equals(fileDropDown.getName())) {
         fileDropDown.setVisible(false);
       }
@@ -353,6 +355,8 @@ public class TopToolbar extends Composite {
         }
       }
     } else { // We have to be in the Designer/Blocks view
+      connectDropDown.setVisible(true);
+      buildDropDown.setVisible(true);
       if ("ProjectDesignOnly".equals(fileDropDown.getName())) {
         fileDropDown.setVisible(true);
       }
